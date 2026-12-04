@@ -3,182 +3,180 @@ import { motion } from 'framer-motion';
 
 const RingCeremonyAnimation = () => {
   return (
-    <div className="relative w-full max-w-[340px] sm:max-w-[400px] aspect-[4/3] flex items-center justify-center select-none bg-transparent">
+    <div className="relative w-full max-w-[320px] aspect-[4/3] flex items-center justify-center select-none bg-transparent">
       <svg
-        viewBox="0 0 400 320"
-        className="w-full h-full drop-shadow-[0_15px_30px_rgba(217,119,6,0.18)]"
+        viewBox="0 0 360 270"
+        className="w-full h-full drop-shadow-[0_14px_28px_rgba(180,83,9,0.14)]"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
         <defs>
-          {/* Radiant Liquid Gold Gradient */}
-          <linearGradient id="ringGold" x1="0%" y1="0%" x2="100%" y2="100%">
+          <radialGradient id="ringAura" cx="50%" cy="48%" r="48%">
+            <stop offset="0%" stopColor="#fef3c7" stopOpacity="0.85" />
+            <stop offset="55%" stopColor="#f1f5f9" stopOpacity="0.45" />
+            <stop offset="100%" stopColor="#fffcf7" stopOpacity="0" />
+          </radialGradient>
+
+          <linearGradient id="platinumBand" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#ffffff" />
+            <stop offset="35%" stopColor="#e2e8f0" />
+            <stop offset="70%" stopColor="#94a3b8" />
+            <stop offset="100%" stopColor="#f8fafc" />
+          </linearGradient>
+
+          <linearGradient id="goldBand" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stopColor="#fef08a" />
-            <stop offset="30%" stopColor="#f59e0b" />
-            <stop offset="70%" stopColor="#d97706" />
-            <stop offset="100%" stopColor="#b45309" />
-          </linearGradient>
-
-          {/* Gleaming Silver Jubilee Gradient */}
-          <linearGradient id="silverJubilee" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#ffffff" />
-            <stop offset="35%" stopColor="#f1f5f9" />
-            <stop offset="70%" stopColor="#cbd5e1" />
-            <stop offset="100%" stopColor="#94a3b8" />
-          </linearGradient>
-
-          {/* Royal Ruby Gradient */}
-          <linearGradient id="ringRuby" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#f43f5e" />
-            <stop offset="40%" stopColor="#be123c" />
-            <stop offset="100%" stopColor="#881337" />
-          </linearGradient>
-
-          {/* Royal Ivory Sherwani */}
-          <linearGradient id="ringSherwani" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#ffffff" />
-            <stop offset="60%" stopColor="#fef3c7" />
+            <stop offset="40%" stopColor="#f59e0b" />
+            <stop offset="75%" stopColor="#b45309" />
             <stop offset="100%" stopColor="#fde68a" />
           </linearGradient>
 
-          <filter id="ringGlow" x="-20%" y="-20%" width="140%" height="140%">
+          <linearGradient id="velvetPillow" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#be123c" />
+            <stop offset="55%" stopColor="#881337" />
+            <stop offset="100%" stopColor="#4c0519" />
+          </linearGradient>
+
+          <filter id="diamondGlow" x="-30%" y="-30%" width="160%" height="160%">
             <feGaussianBlur stdDeviation="3" result="blur" />
             <feComposite in="SourceGraphic" in2="blur" operator="over" />
           </filter>
         </defs>
 
-        {/* Stage Base */}
-        <ellipse cx="200" cy="285" rx="170" ry="24" fill="#fef3c7" stroke="url(#ringGold)" strokeWidth="2.5" />
-        <ellipse cx="200" cy="280" rx="150" ry="19" fill="#ffffff" stroke="url(#ringGold)" strokeWidth="1.2" strokeDasharray="4 4" />
+        {/* Soft Ambient Halo */}
+        <circle cx="180" cy="132" r="118" fill="url(#ringAura)" />
 
-        {/* Velvet Platter Pedestal */}
-        <ellipse cx="200" cy="265" rx="42" ry="10" fill="#fef3c7" stroke="url(#ringGold)" strokeWidth="1.2" />
-        <path d="M168 265 L174 285 L226 285 L232 265 Z" fill="url(#ringRuby)" />
-
-        {/* Velvet Heart Ring Box */}
-        <path
-          d="M200 252 C194 246 182 246 182 254 C182 262 200 270 200 270 C200 270 218 262 218 254 C218 246 206 246 200 252 Z"
-          fill="url(#ringRuby)"
-          stroke="url(#ringGold)"
+        {/* Subtle Celestial Ring Frame */}
+        <circle
+          cx="180"
+          cy="126"
+          r="94"
+          stroke="url(#goldBand)"
           strokeWidth="1"
+          strokeOpacity="0.4"
+          strokeDasharray="3 5"
         />
-        <ellipse cx="200" cy="256" rx="12" ry="4" fill="#581c87" opacity="0.6" />
 
-        {/* Resting 2nd Silver Band inside Box */}
-        <ellipse cx="200" cy="255" rx="6" ry="2.5" fill="none" stroke="url(#silverJubilee)" strokeWidth="2" />
-        <circle cx="200" cy="253.5" r="1.5" fill="#ffffff" filter="url(#ringGlow)" />
+        {/* Royal Crimson Velvet Ring Cushion */}
+        <ellipse cx="180" cy="212" rx="92" ry="18" fill="url(#goldBand)" opacity="0.2" />
+        <path
+          d="M104 196 Q180 170 256 196 Q246 226 180 226 Q114 226 104 196 Z"
+          fill="url(#velvetPillow)"
+          stroke="url(#goldBand)"
+          strokeWidth="1.6"
+        />
+        <path
+          d="M114 196 Q180 176 246 196"
+          stroke="url(#goldBand)"
+          strokeWidth="0.9"
+          strokeDasharray="3 3"
+          opacity="0.7"
+          fill="none"
+        />
+        {/* Golden Corner Tassels */}
+        <circle cx="104" cy="196" r="3.5" fill="url(#goldBand)" />
+        <circle cx="256" cy="196" r="3.5" fill="url(#goldBand)" />
 
-        {/* Male Character (Dad - Left) */}
-        <path d="M125 125 L158 125 L168 250 L115 250 Z" fill="url(#ringSherwani)" stroke="url(#ringGold)" strokeWidth="1.5" />
-        <path d="M130 125 Q125 185 120 250 L127 250 Q134 185 136 125 Z" fill="url(#ringRuby)" stroke="url(#ringGold)" strokeWidth="0.8" />
-
-        {/* Head, Hair & Facial features */}
-        <ellipse cx="141" cy="100" rx="13" ry="15" fill="#fbd5b5" />
-        <path d="M128 98 C128 88 154 88 154 98 C152 90 148 85 141 85 C134 85 130 90 128 98 Z" fill="#1c1917" />
-        <path d="M137 103 Q141 107 145 103" stroke="#1c1917" strokeWidth="1.4" fill="none" />
-        <circle cx="136" cy="97" r="1.3" fill="#1c1917" />
-        <circle cx="146" cy="97" r="1.3" fill="#1c1917" />
-        <path d="M135 102 Q141 100 147 102" stroke="#1c1917" strokeWidth="1.2" fill="none" />
-
-        {/* Female Character (Mom - Right) */}
-        <path d="M242 127 L275 127 L285 250 L232 250 Z" fill="url(#ringRuby)" stroke="url(#ringGold)" strokeWidth="1.5" />
-        <path d="M247 127 Q265 175 284 225 L275 235 Q256 175 242 130 Z" fill="url(#ringGold)" />
-
-        {/* Head, Hair Bun, Bindi & Sindoor */}
-        <ellipse cx="258" cy="100" rx="12" ry="14" fill="#fbd5b5" />
-        <ellipse cx="269" cy="101" rx="5.5" ry="7.5" fill="#1c1917" />
-        <path d="M246 98 C246 88 270 88 270 98 C268 90 264 86 258 86 C252 86 248 90 246 98 Z" fill="#1c1917" />
-        <circle cx="258" cy="96" r="1.5" fill="#e11d48" />
-        <line x1="258" y1="87" x2="258" y2="92" stroke="#e11d48" strokeWidth="1.5" />
-        <path d="M255 103 Q258 107 261 103" stroke="#1c1917" strokeWidth="1.4" fill="none" />
-        <circle cx="254" cy="97" r="1.3" fill="#1c1917" />
-        <circle cx="262" cy="97" r="1.3" fill="#1c1917" />
-        <polygon points="244,104 242,110 246,110" fill="url(#ringGold)" />
-
-        {/* Mom's Receiving Arm (Held gracefully open) */}
-        <path d="M248 140 Q225 175 208 185" stroke="url(#ringRuby)" strokeWidth="7" strokeLinecap="round" fill="none" />
-        {/* Mom's Hand & Fingers */}
-        <ellipse cx="206" cy="186" rx="4.5" ry="4" fill="#fbd5b5" />
-        <line x1="206" y1="184" x2="198" y2="183" stroke="#fbd5b5" strokeWidth="3" strokeLinecap="round" />
-        <line x1="206" y1="186" x2="197" y2="186" stroke="#fbd5b5" strokeWidth="3" strokeLinecap="round" />
-        <line x1="206" y1="188" x2="199" y2="189" stroke="#fbd5b5" strokeWidth="2.5" strokeLinecap="round" />
-
-        {/* Dad's Arm Putting Ring On Mom's Finger (Animated Motion) */}
+        {/* Floating Interlocked Jubilee Rings */}
         <motion.g
-          animate={{ x: [0, 4, 0], y: [0, -3, 0] }}
-          transition={{ repeat: Infinity, duration: 2.5, ease: 'easeInOut' }}
+          animate={{ y: [0, -7, 0] }}
+          transition={{ repeat: Infinity, duration: 3.2, ease: 'easeInOut' }}
         >
-          {/* Dad's Arm */}
-          <path d="M152 140 Q170 172 192 183" stroke="url(#ringSherwani)" strokeWidth="7" strokeLinecap="round" fill="none" />
-          {/* Dad's Fingers holding the ring */}
-          <ellipse cx="193" cy="183" rx="4.5" ry="4" fill="#fbd5b5" />
-          <path d="M193 182 Q196 181 199 184" stroke="#fbd5b5" strokeWidth="3" strokeLinecap="round" fill="none" />
+          {/* Left Ring: Gold Band */}
+          <g transform="rotate(-12 154 128)">
+            <circle
+              cx="154"
+              cy="128"
+              r="38"
+              stroke="url(#goldBand)"
+              strokeWidth="9"
+              fill="none"
+            />
+            <circle
+              cx="154"
+              cy="128"
+              r="38"
+              stroke="#fef9c3"
+              strokeWidth="1.5"
+              strokeOpacity="0.8"
+              fill="none"
+            />
+          </g>
 
-          {/* The Silver Diamond Anniversary Ring */}
-          <ellipse
-            cx="198"
-            cy="185"
-            rx="4.5"
-            ry="7"
+          {/* Right Ring: Gleaming Silver Jubilee Band */}
+          <g transform="rotate(12 206 128)">
+            <circle
+              cx="206"
+              cy="128"
+              r="38"
+              stroke="url(#platinumBand)"
+              strokeWidth="9"
+              fill="none"
+            />
+            <circle
+              cx="206"
+              cy="128"
+              r="38"
+              stroke="#ffffff"
+              strokeWidth="1.5"
+              strokeOpacity="0.9"
+              fill="none"
+            />
+          </g>
+
+          {/* Top Interlocking Arc of Gold Ring so the two rings appear woven together */}
+          <path
+            d="M174 96 A38 38 0 0 1 190 124"
+            stroke="url(#goldBand)"
+            strokeWidth="9"
+            strokeLinecap="round"
             fill="none"
-            stroke="url(#silverJubilee)"
-            strokeWidth="2.5"
           />
 
-          {/* Sparkling Diamond Solitaire */}
-          <polygon
-            points="198,176 201,179 198,182 195,179"
-            fill="#ffffff"
-            stroke="url(#silverJubilee)"
-            strokeWidth="0.8"
-          />
+          {/* Solitaire Diamond Crown on Silver Ring */}
+          <g transform="translate(216, 86)">
+            <polygon
+              points="0,-11 10,-2 6,7 -6,7 -10,-2"
+              fill="#ffffff"
+              stroke="#94a3b8"
+              strokeWidth="1.2"
+            />
+            <polygon points="0,-11 5,-2 0,7 -5,-2" fill="#e0f2fe" opacity="0.85" />
+            <line x1="-10" y1="-2" x2="10" y2="-2" stroke="#cbd5e1" strokeWidth="0.9" />
+          </g>
 
-          {/* Diamond Gleam / Star Flare */}
+          {/* Animated Starburst Gleam on Diamond */}
           <motion.g
-            animate={{ scale: [0.7, 1.4, 0.7], opacity: [0.6, 1, 0.6] }}
-            transition={{ repeat: Infinity, duration: 1.2, ease: 'easeInOut' }}
+            animate={{ scale: [0.65, 1.35, 0.65], opacity: [0.55, 1, 0.55] }}
+            transition={{ repeat: Infinity, duration: 1.6, ease: 'easeInOut' }}
+            style={{ transformOrigin: '216px 84px' }}
           >
-            <path d="M198 174 L198 184" stroke="#ffffff" strokeWidth="1.5" strokeLinecap="round" />
-            <path d="M193 179 L203 179" stroke="#ffffff" strokeWidth="1.5" strokeLinecap="round" />
-            <circle cx="198" cy="179" r="2.5" fill="#ffffff" filter="url(#ringGlow)" />
+            <path d="M216 70 L216 98" stroke="#ffffff" strokeWidth="1.8" strokeLinecap="round" />
+            <path d="M202 84 L230 84" stroke="#ffffff" strokeWidth="1.8" strokeLinecap="round" />
+            <circle cx="216" cy="84" r="3" fill="#ffffff" filter="url(#diamondGlow)" />
           </motion.g>
         </motion.g>
 
-        {/* Sparkles Emitting from the Ring Ceremony */}
+        {/* Floating Golden Sparkles */}
         {[
-          { x: 188, y: 168, delay: 0 },
-          { x: 210, y: 172, delay: 0.4 },
-          { x: 196, y: 196, delay: 0.8 },
-          { x: 204, y: 162, delay: 1.2 },
+          { cx: 112, cy: 102, delay: 0 },
+          { cx: 248, cy: 106, delay: 0.5 },
+          { cx: 180, cy: 62, delay: 1.0 },
+          { cx: 132, cy: 162, delay: 1.4 },
+          { cx: 230, cy: 162, delay: 1.8 },
         ].map((sp, i) => (
-          <motion.circle
+          <motion.g
             key={i}
-            cx={sp.x}
-            cy={sp.y}
-            r="2"
-            fill="#fef08a"
-            filter="url(#ringGlow)"
-            animate={{
-              scale: [0, 1.5, 0],
-              opacity: [0, 1, 0],
-            }}
-            transition={{
-              repeat: Infinity,
-              duration: 1.8,
-              delay: sp.delay,
-              ease: 'easeInOut',
-            }}
-          />
+            animate={{ scale: [0.4, 1.25, 0.4], opacity: [0.2, 1, 0.2] }}
+            transition={{ repeat: Infinity, duration: 2.1, delay: sp.delay, ease: 'easeInOut' }}
+            style={{ transformOrigin: `${sp.cx}px ${sp.cy}px` }}
+          >
+            <path
+              d={`M${sp.cx} ${sp.cy - 4.5} L${sp.cx + 1.2} ${sp.cy - 1.2} L${sp.cx + 4.5} ${sp.cy} L${sp.cx + 1.2} ${sp.cy + 1.2} L${sp.cx} ${sp.cy + 4.5} L${sp.cx - 1.2} ${sp.cy + 1.2} L${sp.cx - 4.5} ${sp.cy} L${sp.cx - 1.2} ${sp.cy - 1.2} Z`}
+              fill="#f59e0b"
+            />
+          </motion.g>
         ))}
-
-        {/* Floating Red Love Heart */}
-        <motion.path
-          d="M200 120 C197 114 190 114 190 121 C190 127 200 133 200 133 C200 133 210 127 210 121 C210 114 203 114 200 120 Z"
-          fill="#e11d48"
-          filter="drop-shadow(0 2px 4px rgba(225,29,72,0.4))"
-          animate={{ scale: [1, 1.25, 1], y: [0, -8, 0] }}
-          transition={{ repeat: Infinity, duration: 2.2, ease: 'easeInOut' }}
-        />
       </svg>
     </div>
   );

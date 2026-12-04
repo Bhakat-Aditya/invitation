@@ -45,49 +45,54 @@ const Hero = () => {
               alt="Sanjana & Susmit Bhakat 25th Anniversary"
               className="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent" />
-
-            <div className="absolute bottom-3.5 left-4 right-4 flex items-center justify-between text-left text-white">
-              <div>
-                <p className="font-serif text-xl sm:text-2xl font-medium tracking-wide">Sanjana &amp; Susmit</p>
-                <p className="text-xs text-amber-200 font-mono font-medium">2001 – 2026 • 25 Golden Years</p>
-              </div>
-            </div>
           </div>
         </div>
 
-        {/* Core Event Information (Clean, borderless luxury cards - NO LOCATION) */}
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto mb-8 text-left">
-          {/* Date */}
-          <div className="festive-card p-4 rounded-2xl flex items-center gap-3.5">
-            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-500 to-amber-600 flex items-center justify-center text-white shadow-md shadow-amber-600/20 shrink-0">
-              <Calendar className="w-5 h-5 text-amber-100" />
-            </div>
-            <div>
-              <p className="text-[10px] uppercase font-mono tracking-wider text-amber-800 font-bold">Party Date</p>
-              <p className="font-serif text-lg text-[#291a10] font-bold">27th December</p>
-            </div>
-          </div>
+        {/* Core Event Information — Royal Invitation Plaque */}
+        <div className="max-w-3xl mx-auto mb-8">
+          <div className="relative rounded-3xl bg-white/85 backdrop-blur-md border border-amber-200/70 shadow-[0_18px_45px_-12px_rgba(180,83,9,0.12)] overflow-hidden">
+            {/* Subtle top gold foil hairline */}
+            <div className="h-[2px] w-full bg-gradient-to-r from-transparent via-amber-400/80 to-transparent" />
 
-          {/* Time */}
-          <div className="festive-card p-4 rounded-2xl flex items-center gap-3.5">
-            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-amber-500 to-amber-600 flex items-center justify-center text-white shadow-md shadow-amber-600/20 shrink-0">
-              <Clock className="w-5 h-5 text-amber-100" />
-            </div>
-            <div>
-              <p className="text-[10px] uppercase font-mono tracking-wider text-amber-800 font-bold">Timings</p>
-              <p className="font-serif text-lg text-[#291a10] font-bold">From 5:00 PM Onwards</p>
-            </div>
-          </div>
+            <div className="grid grid-cols-1 sm:grid-cols-3 divide-y sm:divide-y-0 sm:divide-x divide-amber-200/60">
+              {/* Date */}
+              <div className="px-6 py-5 flex flex-col items-center text-center group transition-colors hover:bg-amber-50/40">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-b from-amber-50 to-amber-100/80 border border-amber-300/60 flex items-center justify-center mb-2.5 shadow-sm transition-transform duration-300 group-hover:scale-105">
+                  <Calendar className="w-4 h-4 text-amber-800" strokeWidth={1.75} />
+                </div>
+                <p className="text-[10px] uppercase font-mono tracking-[0.22em] text-amber-800/80 font-semibold mb-0.5">
+                  Party Date
+                </p>
+                <p className="font-serif text-xl text-[#291a10] font-semibold tracking-wide whitespace-nowrap">
+                  27th December
+                </p>
+              </div>
 
-          {/* Occasion / Milestone */}
-          <div className="festive-card p-4 rounded-2xl flex items-center gap-3.5">
-            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-rose-600 to-amber-600 flex items-center justify-center text-white shadow-md shadow-rose-600/20 shrink-0">
-              <Heart className="w-5 h-5 text-rose-100" />
-            </div>
-            <div>
-              <p className="text-[10px] uppercase font-mono tracking-wider text-amber-800 font-bold">Milestone</p>
-              <p className="font-serif text-lg text-[#291a10] font-bold">The Silver Jubilee</p>
+              {/* Time */}
+              <div className="px-6 py-5 flex flex-col items-center text-center group transition-colors hover:bg-amber-50/40">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-b from-amber-50 to-amber-100/80 border border-amber-300/60 flex items-center justify-center mb-2.5 shadow-sm transition-transform duration-300 group-hover:scale-105">
+                  <Clock className="w-4 h-4 text-amber-800" strokeWidth={1.75} />
+                </div>
+                <p className="text-[10px] uppercase font-mono tracking-[0.22em] text-amber-800/80 font-semibold mb-0.5">
+                  Timings
+                </p>
+                <p className="font-serif text-xl text-[#291a10] font-semibold tracking-wide whitespace-nowrap">
+                  5:00 PM Onwards
+                </p>
+              </div>
+
+              {/* Milestone */}
+              <div className="px-6 py-5 flex flex-col items-center text-center group transition-colors hover:bg-amber-50/40">
+                <div className="w-10 h-10 rounded-full bg-gradient-to-b from-rose-50 to-amber-50 border border-amber-300/60 flex items-center justify-center mb-2.5 shadow-sm transition-transform duration-300 group-hover:scale-105">
+                  <Heart className="w-4 h-4 text-rose-700" strokeWidth={1.75} />
+                </div>
+                <p className="text-[10px] uppercase font-mono tracking-[0.22em] text-amber-800/80 font-semibold mb-0.5">
+                  Milestone
+                </p>
+                <p className="font-serif text-xl royal-gold-text font-bold tracking-wide whitespace-nowrap">
+                  The Silver Jubilee
+                </p>
+              </div>
             </div>
           </div>
         </div>

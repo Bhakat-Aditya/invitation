@@ -112,13 +112,9 @@ const Circular3DMovieReel = () => {
                     >
                       <img
                         src={mem.image}
-                        alt={mem.title}
+                        alt={`Memory ${idx + 1}`}
                         className="w-full h-full object-cover"
                       />
-                      <div className="absolute inset-0 bg-black/20" />
-                      <div className="absolute bottom-0 inset-x-0 bg-[#26020b]/90 text-[8px] sm:text-[10px] text-center font-mono text-[#fef08a] truncate px-1 font-bold">
-                        {mem.year}
-                      </div>
                     </div>
                   </div>
                 );
@@ -143,49 +139,13 @@ const Circular3DMovieReel = () => {
             ========================================================================= */}
         <div className="lg:col-span-5 flex flex-col justify-center">
           <div className="royal-wine-card p-6 sm:p-8 rounded-3xl shadow-2xl relative overflow-hidden border-2 border-[#d4af37]">
-            {/* Header Stamp */}
-            <div className="flex items-center justify-between pb-3 border-b border-[#d4af37]/30 mb-4">
-              <div className="flex items-center gap-2">
-                <span className="w-2.5 h-2.5 rounded-full bg-[#fef08a] animate-ping" />
-                <span className="text-xs font-mono uppercase tracking-[0.2em] text-[#fef08a] font-bold">
-                  Scene #{activeMemory.id} of {totalMemories}
-                </span>
-              </div>
-              <span className="px-3 py-1 rounded-full bg-[#3d0615] text-[#fef08a] font-mono text-xs font-bold border border-[#d4af37]">
-                Year {activeMemory.year}
-              </span>
-            </div>
-
-            {/* Active Film Snapshot with Circular Projector Vignette */}
+            {/* Active Film Snapshot */}
             <div className="relative rounded-2xl overflow-hidden aspect-video mb-4 border border-[#d4af37] bg-black shadow-lg">
               <img
                 src={activeMemory.image}
-                alt={activeMemory.title}
+                alt={`Memory ${activeMemory.id}`}
                 className="w-full h-full object-cover transition-transform duration-700"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent" />
-              
-              <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
-                <span className="text-[#fef08a] font-serif italic text-sm">
-                  Vintage Memory Reel
-                </span>
-                <span className="text-[10px] font-mono bg-black/60 px-2.5 py-0.5 rounded border border-[#d4af37]/40 text-[#fde68a]">
-                  Demo Frame
-                </span>
-              </div>
-            </div>
-
-            {/* Scene Description */}
-            <div className="space-y-1.5 mb-5">
-              <h3 className="font-serif text-2xl sm:text-3xl text-white font-bold">
-                {activeMemory.title}
-              </h3>
-              <p className="font-serif italic text-[#fde68a] text-sm font-semibold">
-                &ldquo;{activeMemory.subtitle}&rdquo;
-              </p>
-              <p className="text-amber-100/80 text-sm font-serif font-light leading-relaxed pt-1">
-                Cherished moments from Midnapore to Kolkata — honoring a quarter century of love, family bond, and quiet strength.
-              </p>
             </div>
 
             {/* Circular Orbit Selector Dots */}

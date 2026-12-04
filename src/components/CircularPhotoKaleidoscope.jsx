@@ -52,7 +52,7 @@ const CircularPhotoKaleidoscope = () => {
                 <div className="w-full h-full rounded-full overflow-hidden border-2 border-[#1a0208] relative bg-black">
                   <img
                     src={photo.image}
-                    alt={photo.title}
+                    alt={`Memory ${index + 1}`}
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-115"
                   />
@@ -67,16 +67,6 @@ const CircularPhotoKaleidoscope = () => {
                 <div className="absolute -bottom-1 right-2 w-8 h-8 rounded-full bg-[#3d0615] border border-[#d4af37] flex items-center justify-center text-[#d4af37] shadow group-hover:scale-125 transition-transform">
                   <Heart className="w-4 h-4 fill-[#d4af37]" />
                 </div>
-              </div>
-
-              {/* Caption Underneath */}
-              <div className="mt-3 text-center">
-                <h4 className="font-serif text-base sm:text-lg text-white font-bold group-hover:text-[#fef08a] transition-colors">
-                  {photo.title}
-                </h4>
-                <p className="text-amber-200/70 text-xs font-serif font-light mt-0.5 line-clamp-1 max-w-[180px]">
-                  {photo.caption}
-                </p>
               </div>
             </div>
           ))}
@@ -121,18 +111,12 @@ const CircularPhotoKaleidoscope = () => {
               <div className="relative rounded-3xl overflow-hidden border-2 border-[#d4af37] shadow-[0_25px_70px_rgba(0,0,0,0.9)] max-h-[70vh] bg-black">
                 <img
                   src={GALLERY_PHOTOS[activePhotoIndex].image}
-                  alt={GALLERY_PHOTOS[activePhotoIndex].title}
+                  alt={`Memory ${activePhotoIndex + 1}`}
                   className="w-full h-full max-h-[70vh] object-contain"
                 />
               </div>
 
               <div className="mt-4 text-center max-w-xl text-white">
-                <h3 className="font-serif text-2xl font-bold text-[#fef08a]">
-                  {GALLERY_PHOTOS[activePhotoIndex].title}
-                </h3>
-                <p className="font-serif text-amber-100 text-sm font-light mt-1">
-                  {GALLERY_PHOTOS[activePhotoIndex].caption}
-                </p>
                 <span className="inline-block mt-2 font-mono text-[11px] uppercase tracking-[0.2em] text-[#d4af37]">
                   {activePhotoIndex + 1} of {GALLERY_PHOTOS.length}
                 </span>

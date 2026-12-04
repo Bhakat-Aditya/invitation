@@ -3,154 +3,198 @@ import { motion } from 'framer-motion';
 
 const CakeCuttingAnimation = () => {
   return (
-    <div className="relative w-full max-w-[340px] sm:max-w-[400px] aspect-[4/3] flex items-center justify-center select-none bg-transparent">
+    <div className="relative w-full max-w-[320px] aspect-[4/3] flex items-center justify-center select-none bg-transparent">
       <svg
-        viewBox="0 0 400 320"
-        className="w-full h-full drop-shadow-[0_15px_30px_rgba(217,119,6,0.18)]"
+        viewBox="0 0 360 270"
+        className="w-full h-full drop-shadow-[0_14px_28px_rgba(180,83,9,0.14)]"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
         <defs>
-          {/* Radiant Liquid Gold Gradient */}
-          <linearGradient id="vibrantGold" x1="0%" y1="0%" x2="100%" y2="100%">
+          <radialGradient id="cakeAura" cx="50%" cy="52%" r="48%">
+            <stop offset="0%" stopColor="#fef3c7" stopOpacity="0.85" />
+            <stop offset="60%" stopColor="#fde68a" stopOpacity="0.25" />
+            <stop offset="100%" stopColor="#fffcf7" stopOpacity="0" />
+          </radialGradient>
+
+          <linearGradient id="cakeGold" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stopColor="#fef08a" />
-            <stop offset="30%" stopColor="#f59e0b" />
+            <stop offset="35%" stopColor="#f59e0b" />
             <stop offset="70%" stopColor="#d97706" />
-            <stop offset="100%" stopColor="#b45309" />
+            <stop offset="100%" stopColor="#92400e" />
           </linearGradient>
 
-          {/* Rich Royal Crimson/Ruby Gradient */}
-          <linearGradient id="royalRuby" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#f43f5e" />
-            <stop offset="40%" stopColor="#be123c" />
+          <linearGradient id="cakeCream" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stopColor="#fffbeb" />
+            <stop offset="45%" stopColor="#ffffff" />
+            <stop offset="100%" stopColor="#fef3c7" />
+          </linearGradient>
+
+          <linearGradient id="cakeRose" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stopColor="#fb7185" />
+            <stop offset="50%" stopColor="#e11d48" />
             <stop offset="100%" stopColor="#881337" />
           </linearGradient>
 
-          {/* Royal Ivory & Gold Sherwani */}
-          <linearGradient id="royalSherwani" x1="0%" y1="0%" x2="100%" y2="100%">
+          <linearGradient id="bladeSilver" x1="0%" y1="0%" x2="100%" y2="100%">
             <stop offset="0%" stopColor="#ffffff" />
-            <stop offset="60%" stopColor="#fef3c7" />
-            <stop offset="100%" stopColor="#fde68a" />
+            <stop offset="55%" stopColor="#e2e8f0" />
+            <stop offset="100%" stopColor="#94a3b8" />
           </linearGradient>
 
-          {/* Celebratory Vanilla Cake */}
-          <linearGradient id="festiveCake" x1="0%" y1="0%" x2="0%" y2="100%">
-            <stop offset="0%" stopColor="#ffffff" />
-            <stop offset="100%" stopColor="#fffbeb" />
-          </linearGradient>
-
-          <filter id="candleGlow" x="-20%" y="-20%" width="140%" height="140%">
-            <feGaussianBlur stdDeviation="3" result="blur" />
+          <filter id="warmGlow" x="-30%" y="-30%" width="160%" height="160%">
+            <feGaussianBlur stdDeviation="3.5" result="blur" />
             <feComposite in="SourceGraphic" in2="blur" operator="over" />
           </filter>
         </defs>
 
-        {/* Stage Base with Golden Ring */}
-        <ellipse cx="200" cy="285" rx="170" ry="24" fill="#fef3c7" stroke="url(#vibrantGold)" strokeWidth="2.5" />
-        <ellipse cx="200" cy="280" rx="150" ry="19" fill="#ffffff" stroke="url(#vibrantGold)" strokeWidth="1.2" strokeDasharray="4 4" />
+        {/* Soft Ambient Golden Glow */}
+        <circle cx="180" cy="140" r="120" fill="url(#cakeAura)" />
 
-        {/* Stage Table draped in Royal Ruby & Gold */}
-        <path d="M142 235 L258 235 L272 285 L128 285 Z" fill="url(#royalRuby)" stroke="url(#vibrantGold)" strokeWidth="1.5" />
-        <path d="M138 235 Q200 246 262 235 L257 246 Q200 258 143 246 Z" fill="url(#vibrantGold)" />
+        {/* Decorative Botanical Arch Frame */}
+        <path
+          d="M78 218 A112 112 0 1 1 282 218"
+          stroke="url(#cakeGold)"
+          strokeWidth="1"
+          strokeOpacity="0.45"
+          strokeDasharray="3 5"
+        />
 
-        {/* 3-Tier Anniversary Cake */}
+        {/* Golden Pedestal Stand */}
+        <ellipse cx="180" cy="232" rx="68" ry="10" fill="url(#cakeGold)" opacity="0.22" />
+        <path d="M158 212 L202 212 L194 230 L166 230 Z" fill="url(#cakeGold)" />
+        <ellipse cx="180" cy="230" rx="34" ry="6" fill="url(#cakeGold)" />
+        <ellipse cx="180" cy="212" rx="82" ry="12" fill="url(#cakeGold)" />
+        <ellipse cx="180" cy="210" rx="76" ry="9" fill="#fffdf7" />
+
         {/* Bottom Tier */}
-        <rect x="166" y="200" width="68" height="28" rx="4" fill="url(#festiveCake)" stroke="url(#vibrantGold)" strokeWidth="1.5" />
-        <ellipse cx="200" cy="200" rx="34" ry="6" fill="#ffffff" />
-        <line x1="166" y1="214" x2="234" y2="214" stroke="#f59e0b" strokeWidth="1.5" strokeDasharray="3 2" />
+        <path
+          d="M118 170 L118 206 C118 213 242 213 242 206 L242 170 Z"
+          fill="url(#cakeCream)"
+          stroke="url(#cakeGold)"
+          strokeWidth="1.4"
+        />
+        <ellipse cx="180" cy="170" rx="62" ry="9" fill="#ffffff" stroke="url(#cakeGold)" strokeWidth="1.2" />
+        {/* Scalloped Piping & Gold Pearls */}
+        <path
+          d="M119 175 Q131 184 143 175 Q155 184 167 175 Q180 184 193 175 Q205 184 217 175 Q229 184 241 175"
+          stroke="url(#cakeGold)"
+          strokeWidth="1.5"
+          fill="none"
+        />
+        {[130, 155, 180, 205, 230].map((cx) => (
+          <circle key={cx} cx={cx} cy="203" r="2.2" fill="url(#cakeGold)" />
+        ))}
 
         {/* Middle Tier */}
-        <rect x="176" y="174" width="48" height="26" rx="3" fill="url(#festiveCake)" stroke="url(#vibrantGold)" strokeWidth="1.5" />
-        <ellipse cx="200" cy="174" rx="24" ry="5" fill="#ffffff" />
-        <line x1="176" y1="187" x2="224" y2="187" stroke="#f59e0b" strokeWidth="1.2" strokeDasharray="3 2" />
+        <path
+          d="M134 134 L134 166 C134 172 226 172 226 166 L226 134 Z"
+          fill="url(#cakeCream)"
+          stroke="url(#cakeGold)"
+          strokeWidth="1.4"
+        />
+        <ellipse cx="180" cy="134" rx="46" ry="7.5" fill="#ffffff" stroke="url(#cakeGold)" strokeWidth="1.2" />
+        <path
+          d="M135 139 Q146 147 157 139 Q168 147 180 139 Q192 147 203 139 Q214 147 225 139"
+          stroke="#e11d48"
+          strokeOpacity="0.6"
+          strokeWidth="1.4"
+          fill="none"
+        />
 
         {/* Top Tier */}
-        <rect x="186" y="152" width="28" height="22" rx="2.5" fill="url(#festiveCake)" stroke="url(#vibrantGold)" strokeWidth="1.5" />
-        <ellipse cx="200" cy="152" rx="14" ry="4" fill="#ffffff" />
+        <path
+          d="M150 102 L150 130 C150 135 210 135 210 130 L210 102 Z"
+          fill="url(#cakeCream)"
+          stroke="url(#cakeGold)"
+          strokeWidth="1.4"
+        />
+        <ellipse cx="180" cy="102" rx="30" ry="5.5" fill="#ffffff" stroke="url(#cakeGold)" strokeWidth="1.2" />
 
-        {/* "25" Golden Cake Topper */}
-        <text x="200" y="144" textAnchor="middle" fill="url(#vibrantGold)" fontSize="13" fontWeight="bold" fontFamily="Cinzel, serif" filter="drop-shadow(0 1px 2px rgba(180,83,9,0.4))">
+        {/* Floral Crimson Roses Accent on Cake Tiers */}
+        <g transform="translate(132, 166)">
+          <circle cx="0" cy="0" r="6" fill="url(#cakeRose)" />
+          <circle cx="-1.5" cy="-1.5" r="2.5" fill="#fda4af" opacity="0.7" />
+          <path d="M5 2 Q12 0 10 6 Q5 6 5 2 Z" fill="#15803d" opacity="0.75" />
+        </g>
+        <g transform="translate(222, 198)">
+          <circle cx="0" cy="0" r="6.5" fill="url(#cakeRose)" />
+          <circle cx="-1.5" cy="-1.5" r="2.5" fill="#fda4af" opacity="0.7" />
+          <path d="M-6 2 Q-13 0 -11 6 Q-6 6 -6 2 Z" fill="#15803d" opacity="0.75" />
+        </g>
+
+        {/* Golden "25" Crest Topper */}
+        <line x1="180" y1="86" x2="180" y2="100" stroke="url(#cakeGold)" strokeWidth="2" />
+        <circle cx="180" cy="70" r="17" fill="#fffdf7" stroke="url(#cakeGold)" strokeWidth="1.8" />
+        <circle cx="180" cy="70" r="13.5" fill="none" stroke="url(#cakeGold)" strokeWidth="0.8" strokeDasharray="2 2" />
+        <text
+          x="180"
+          y="75"
+          textAnchor="middle"
+          fill="url(#cakeGold)"
+          fontSize="14"
+          fontWeight="bold"
+          fontFamily="Cinzel, Cormorant Garamond, serif"
+        >
           25
         </text>
 
-        {/* Glowing Flickering Candle Flames */}
-        <line x1="192" y1="152" x2="192" y2="146" stroke="#f59e0b" strokeWidth="1.5" />
-        <line x1="208" y1="152" x2="208" y2="146" stroke="#f59e0b" strokeWidth="1.5" />
-        
-        <motion.path
-          d="M192 145 C190 141 190 138 192 135 C194 138 194 141 192 145 Z"
-          fill="#f59e0b"
-          filter="url(#candleGlow)"
-          animate={{ scale: [1, 1.3, 0.95, 1], y: [0, -1.5, 0] }}
-          transition={{ repeat: Infinity, duration: 0.6 }}
-        />
-        <motion.path
-          d="M208 145 C206 141 206 138 208 135 C210 138 210 141 208 145 Z"
-          fill="#f59e0b"
-          filter="url(#candleGlow)"
-          animate={{ scale: [0.95, 1.25, 1, 0.95], y: [0, -1.5, 0] }}
-          transition={{ repeat: Infinity, duration: 0.5, delay: 0.2 }}
-        />
+        {/* Flickering Candles */}
+        {[162, 198].map((cx, idx) => (
+          <g key={cx}>
+            <rect x={cx - 1.5} y="88" width="3" height="12" rx="1" fill="#fde68a" stroke="#d97706" strokeWidth="0.7" />
+            <motion.path
+              d={`M${cx} 87 C${cx - 3.5} 82 ${cx - 2.5} 77 ${cx} 74 C${cx + 2.5} 77 ${cx + 3.5} 82 ${cx} 87 Z`}
+              fill="#f59e0b"
+              filter="url(#warmGlow)"
+              animate={{ scale: [1, 1.22, 0.94, 1], y: [0, -1.5, 0] }}
+              transition={{ repeat: Infinity, duration: 0.7 + idx * 0.15, ease: 'easeInOut' }}
+            />
+          </g>
+        ))}
 
-        {/* Male Character (Dad - Left in Royal Gold & Ivory Sherwani) */}
-        <path d="M125 125 L158 125 L168 250 L115 250 Z" fill="url(#royalSherwani)" stroke="url(#vibrantGold)" strokeWidth="1.5" />
-        {/* Stole */}
-        <path d="M130 125 Q125 185 120 250 L127 250 Q134 185 136 125 Z" fill="url(#royalRuby)" stroke="url(#vibrantGold)" strokeWidth="0.8" />
-
-        {/* Head & Hair */}
-        <ellipse cx="141" cy="100" rx="13" ry="15" fill="#fbd5b5" />
-        <path d="M128 98 C128 88 154 88 154 98 C152 90 148 85 141 85 C134 85 130 90 128 98 Z" fill="#1c1917" />
-        {/* Smile & Eyes */}
-        <path d="M137 103 Q141 107 145 103" stroke="#1c1917" strokeWidth="1.4" fill="none" />
-        <circle cx="136" cy="97" r="1.3" fill="#1c1917" />
-        <circle cx="146" cy="97" r="1.3" fill="#1c1917" />
-        <path d="M135 102 Q141 100 147 102" stroke="#1c1917" strokeWidth="1.2" fill="none" />
-
-        {/* Female Character (Mom - Right in Rich Royal Crimson Banarasi Saree & Gold Zari) */}
-        <path d="M242 127 L275 127 L285 250 L232 250 Z" fill="url(#royalRuby)" stroke="url(#vibrantGold)" strokeWidth="1.5" />
-        {/* Gold Zari Pallu */}
-        <path d="M247 127 Q265 175 284 225 L275 235 Q256 175 242 130 Z" fill="url(#vibrantGold)" />
-
-        {/* Head, Hair Bun & Red Bindi */}
-        <ellipse cx="258" cy="100" rx="12" ry="14" fill="#fbd5b5" />
-        <ellipse cx="269" cy="101" rx="5.5" ry="7.5" fill="#1c1917" />
-        <path d="M246 98 C246 88 270 88 270 98 C268 90 264 86 258 86 C252 86 248 90 246 98 Z" fill="#1c1917" />
-        {/* Bindi & Sindoor */}
-        <circle cx="258" cy="96" r="1.5" fill="#e11d48" />
-        <line x1="258" y1="87" x2="258" y2="92" stroke="#e11d48" strokeWidth="1.5" />
-        {/* Smile & Eyes */}
-        <path d="M255 103 Q258 107 261 103" stroke="#1c1917" strokeWidth="1.4" fill="none" />
-        <circle cx="254" cy="97" r="1.3" fill="#1c1917" />
-        <circle cx="262" cy="97" r="1.3" fill="#1c1917" />
-        {/* Gold Earring */}
-        <polygon points="244,104 242,110 246,110" fill="url(#vibrantGold)" />
-
-        {/* Cutting Knife Motion (Hands moving together in love) */}
+        {/* Animated Pearl & Gold Cake Knife Gently Slicing */}
         <motion.g
-          animate={{ y: [0, 8, 0] }}
-          transition={{ repeat: Infinity, duration: 2.2, ease: 'easeInOut' }}
+          animate={{ y: [0, 8, 0], rotate: [0, -3, 0] }}
+          transition={{ repeat: Infinity, duration: 2.8, ease: 'easeInOut' }}
+          style={{ transformOrigin: '245px 128px' }}
         >
-          {/* Dad's Arm */}
-          <path d="M152 140 Q175 165 195 182" stroke="url(#royalSherwani)" strokeWidth="7" strokeLinecap="round" fill="none" />
-          <ellipse cx="195" cy="182" rx="4" ry="4" fill="#fbd5b5" />
-
-          {/* Mom's Arm */}
-          <path d="M248 140 Q225 165 203 182" stroke="url(#royalRuby)" strokeWidth="7" strokeLinecap="round" fill="none" />
-          <ellipse cx="203" cy="182" rx="4" ry="4" fill="#fbd5b5" />
-
-          {/* Knife */}
-          <polygon points="195,184 205,181 197,215 194,213" fill="#ffffff" stroke="url(#vibrantGold)" strokeWidth="1" />
-          <rect x="195" y="176" width="5" height="8" rx="1" fill="url(#vibrantGold)" />
+          {/* Blade */}
+          <path
+            d="M214 142 L254 114 L257 119 L219 147 C216 149 212 145 214 142 Z"
+            fill="url(#bladeSilver)"
+            stroke="#cbd5e1"
+            strokeWidth="0.8"
+          />
+          {/* Gold Bolster & Pearl Handle */}
+          <rect x="252" y="111" width="6" height="8" rx="1" transform="rotate(-35 255 115)" fill="url(#cakeGold)" />
+          <path
+            d="M258 111 L282 94 C285 92 288 96 285 99 L261 116 Z"
+            fill="#fffdf7"
+            stroke="url(#cakeGold)"
+            strokeWidth="1.2"
+          />
         </motion.g>
 
-        {/* Vibrant Floating Heart */}
-        <motion.path
-          d="M200 123 C197 117 190 117 190 124 C190 130 200 136 200 136 C200 136 210 130 210 124 C210 117 203 117 200 123 Z"
-          fill="#e11d48"
-          filter="drop-shadow(0 2px 5px rgba(225,29,72,0.4))"
-          animate={{ y: [0, -14, 0], scale: [0.95, 1.25, 0.95] }}
-          transition={{ repeat: Infinity, duration: 2.4, ease: 'easeInOut' }}
-        />
+        {/* Rising Golden Sparkles */}
+        {[
+          { cx: 122, cy: 112, delay: 0 },
+          { cx: 238, cy: 96, delay: 0.6 },
+          { cx: 146, cy: 76, delay: 1.1 },
+          { cx: 215, cy: 68, delay: 1.6 },
+        ].map((sp, i) => (
+          <motion.g
+            key={i}
+            animate={{ scale: [0.4, 1.2, 0.4], opacity: [0.25, 1, 0.25], y: [0, -6, 0] }}
+            transition={{ repeat: Infinity, duration: 2.2, delay: sp.delay, ease: 'easeInOut' }}
+            style={{ transformOrigin: `${sp.cx}px ${sp.cy}px` }}
+          >
+            <path
+              d={`M${sp.cx} ${sp.cy - 5} L${sp.cx + 1.4} ${sp.cy - 1.4} L${sp.cx + 5} ${sp.cy} L${sp.cx + 1.4} ${sp.cy + 1.4} L${sp.cx} ${sp.cy + 5} L${sp.cx - 1.4} ${sp.cy + 1.4} L${sp.cx - 5} ${sp.cy} L${sp.cx - 1.4} ${sp.cy - 1.4} Z`}
+              fill="#f59e0b"
+            />
+          </motion.g>
+        ))}
       </svg>
     </div>
   );

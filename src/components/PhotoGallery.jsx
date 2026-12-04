@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { AnimatePresence } from 'framer-motion';
-import { Image, X, ChevronLeft, ChevronRight, ZoomIn, Heart } from 'lucide-react';
+import { Image, X, ChevronLeft, ChevronRight, ZoomIn } from 'lucide-react';
 import { GALLERY_PHOTOS } from '../data/photos';
 
 const PhotoGallery = () => {
@@ -46,11 +46,11 @@ const PhotoGallery = () => {
               className="group relative cursor-pointer"
             >
               {/* Royal Gold Frame Card */}
-              <div className="royal-wine-card p-4 rounded-2xl border border-[#d4af37]/40 hover:border-[#d4af37] shadow-xl hover:shadow-[0_15px_35px_rgba(0,0,0,0.8)] transition-all duration-500 group-hover:-translate-y-2">
+              <div className="royal-wine-card p-3 rounded-2xl border border-[#d4af37]/40 hover:border-[#d4af37] shadow-xl hover:shadow-[0_15px_35px_rgba(0,0,0,0.8)] transition-all duration-500 group-hover:-translate-y-2">
                 <div className="relative overflow-hidden rounded-xl aspect-[4/3] bg-black">
                   <img
                     src={photo.image}
-                    alt={photo.title}
+                    alt={`Memory ${index + 1}`}
                     loading="lazy"
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-108"
                   />
@@ -59,21 +59,6 @@ const PhotoGallery = () => {
                       <ZoomIn className="w-5 h-5" />
                     </div>
                   </div>
-                </div>
-
-                {/* Caption underneath */}
-                <div className="pt-4 px-1 flex items-start justify-between">
-                  <div>
-                    <h4 className="font-serif text-lg text-white font-bold group-hover:text-[#fef08a] transition-colors">
-                      {photo.title}
-                    </h4>
-                    <p className="text-amber-200/70 text-xs font-serif font-light mt-0.5 line-clamp-1">
-                      {photo.caption}
-                    </p>
-                  </div>
-                  <span className="p-1.5 rounded-full text-[#d4af37]">
-                    <Heart className="w-4 h-4 fill-[#d4af37]" />
-                  </span>
                 </div>
               </div>
             </div>
@@ -119,18 +104,12 @@ const PhotoGallery = () => {
               <div className="relative rounded-2xl overflow-hidden border-2 border-[#d4af37] shadow-[0_25px_70px_rgba(0,0,0,0.9)] max-h-[70vh] bg-black">
                 <img
                   src={GALLERY_PHOTOS[activePhotoIndex].image}
-                  alt={GALLERY_PHOTOS[activePhotoIndex].title}
+                  alt={`Memory ${activePhotoIndex + 1}`}
                   className="w-full h-full max-h-[70vh] object-contain"
                 />
               </div>
 
               <div className="mt-4 text-center max-w-xl text-white">
-                <h3 className="font-serif text-2xl font-bold text-[#fef08a]">
-                  {GALLERY_PHOTOS[activePhotoIndex].title}
-                </h3>
-                <p className="font-serif text-amber-100 text-sm font-light mt-1">
-                  {GALLERY_PHOTOS[activePhotoIndex].caption}
-                </p>
                 <span className="inline-block mt-2 font-mono text-[11px] uppercase tracking-[0.2em] text-[#d4af37]">
                   {activePhotoIndex + 1} of {GALLERY_PHOTOS.length}
                 </span>

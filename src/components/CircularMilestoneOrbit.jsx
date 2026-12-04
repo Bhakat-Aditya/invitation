@@ -1,7 +1,7 @@
 import React, { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { Sparkles, Calendar, MapPin, Heart } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 import { TIMELINE_STORIES } from '../data/photos';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -104,7 +104,7 @@ const CircularMilestoneOrbit = () => {
 
               return (
                 <div
-                  key={s.year}
+                  key={s.id}
                   style={{ transform: `translate(${x}px, ${y}px)` }}
                   onClick={() => setActiveStoryIndex(idx)}
                   className={`absolute cursor-pointer transition-all duration-300 rounded-full flex flex-col items-center justify-center ${
@@ -113,7 +113,7 @@ const CircularMilestoneOrbit = () => {
                       : 'w-11 h-11 sm:w-14 sm:h-14 bg-[#3d0615] text-[#fef08a] border-2 border-[#d4af37]/60 hover:scale-105'
                   }`}
                 >
-                  <span className="font-serif font-bold text-xs sm:text-sm">{s.year}</span>
+                  <span className="font-serif font-bold text-xs sm:text-sm">{idx + 1}</span>
                 </div>
               );
             })}
@@ -137,57 +137,19 @@ const CircularMilestoneOrbit = () => {
         <div className="lg:col-span-6 flex flex-col justify-center">
           <div className="royal-wine-card p-6 sm:p-9 rounded-3xl border-2 border-[#d4af37] shadow-2xl relative overflow-hidden">
             
-            {/* Header Stamp */}
-            <div className="flex items-center justify-between pb-3 border-b border-[#d4af37]/30 mb-4">
-              <div className="flex items-center gap-2">
-                <Calendar className="w-4 h-4 text-[#d4af37]" />
-                <span className="font-serif font-bold text-xl text-[#fef08a]">
-                  Chapter {activeStory.year}
-                </span>
-              </div>
-              <span className="px-3 py-1 rounded-full bg-[#d4af37] text-[#26020b] font-mono text-xs font-bold shadow">
-                {activeStory.tag}
-              </span>
-            </div>
-
-            {/* Photo with Circular Ornate Vignette */}
+            {/* Pure Photo Display */}
             <div className="relative rounded-2xl overflow-hidden aspect-video mb-4 border border-[#d4af37] bg-black shadow-lg">
               <img
                 src={activeStory.image}
-                alt={activeStory.title}
+                alt={`Memory ${activeStoryIndex + 1}`}
                 className="w-full h-full object-cover transition-transform duration-700 hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-transparent to-transparent" />
-
-              <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-xs">
-                <span className="flex items-center gap-1 text-[#fef08a] font-sans">
-                  <MapPin className="w-3.5 h-3.5 text-[#d4af37]" />
-                  {activeStory.location}
-                </span>
-                <span className="text-[10px] font-mono bg-black/60 px-2 py-0.5 rounded border border-[#d4af37]/40 text-[#fde68a]">
-                  Milestone Photo
-                </span>
-              </div>
-            </div>
-
-            {/* Text Description */}
-            <div className="space-y-2 mb-5">
-              <h3 className="font-serif text-2xl sm:text-3xl text-white font-bold">
-                {activeStory.title}
-              </h3>
-              <p className="text-amber-100/90 text-sm font-serif font-light leading-relaxed">
-                {activeStory.description}
-              </p>
-              <div className="pt-2 flex items-start gap-2 text-xs font-serif italic text-[#fde68a]">
-                <Heart className="w-4 h-4 text-[#d4af37] fill-[#d4af37] shrink-0 mt-0.5" />
-                <span>&ldquo;{activeStory.quote}&rdquo;</span>
-              </div>
             </div>
 
             {/* Orbit Indicator */}
             <div className="flex items-center justify-between pt-3 border-t border-[#d4af37]/30 text-xs font-mono text-[#d4af37]">
-              <span>Milestone {activeStoryIndex + 1} of {totalStories}</span>
-              <span>Scroll to orbit through years →</span>
+              <span>Photo {activeStoryIndex + 1} of {totalStories}</span>
+              <span>Scroll to orbit through photos →</span>
             </div>
 
           </div>
