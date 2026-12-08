@@ -16,7 +16,7 @@ const Hero = () => {
         {/* Monogram Pill */}
         <div className="inline-flex items-center gap-2.5 px-6 py-2 rounded-full bg-white/90 shadow-sm text-amber-950 text-xs font-mono uppercase tracking-[0.25em] mb-6">
           <Sparkles className="w-3.5 h-3.5 text-amber-600 animate-pulse" />
-          <span className="font-semibold text-amber-950">The Silver Jubilee • 2001 – 2026</span>
+          <span className="font-semibold text-amber-950">The Silver Jubilee</span>
           <Heart className="w-3.5 h-3.5 fill-rose-600 text-rose-600" />
         </div>
 

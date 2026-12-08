@@ -81,7 +81,7 @@ const MovieEndingAnimation = () => {
         {/* Cinema Header */}
         <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-white/90 shadow-sm text-amber-950 text-xs font-mono uppercase tracking-[0.25em] mb-3">
           <Clapperboard className="w-4 h-4 text-amber-600" />
-          <span>The Silver Screen Finale • 2001 – 2026</span>
+          <span>The Silver Screen Finale</span>
         </div>
 
         <h2 className="font-serif text-4xl sm:text-6xl text-[#291a10] font-normal mb-3">
@@ -107,7 +107,7 @@ const MovieEndingAnimation = () => {
                   <span key={i} className="w-3.5 h-2 rounded-[2px] bg-amber-400/20 border border-amber-400/30 inline-block" />
                 ))}
               </div>
-              <span>SCENE 2001–2026 ●</span>
+              <span>SILVER JUBILEE ●</span>
             </div>
 
             {/* Photos Strip 1 (Pure images only, borderless) */}
@@ -129,7 +129,7 @@ const MovieEndingAnimation = () => {
 
             {/* Bottom Film Sprocket Holes & Metadata */}
             <div className="flex items-center justify-between px-4 mt-2.5 text-[9px] font-mono text-amber-400/60 uppercase tracking-widest">
-              <span>● 27 DEC 2026</span>
+              <span>● 27 DECEMBER</span>
               <div className="flex gap-4">
                 {[...Array(24)].map((_, i) => (
                   <span key={i} className="w-3.5 h-2 rounded-[2px] bg-amber-400/20 border border-amber-400/30 inline-block" />

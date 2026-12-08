@@ -1,18 +1,12 @@
 import React, { useState, useEffect } from 'react';
-import { Volume2, VolumeX, Menu, X, Heart, Sparkles, Calendar } from 'lucide-react';
-import { soundPlayer } from '../utils/audio';
+import { Menu, X, Heart } from 'lucide-react';
 import { scrollToTarget } from '../utils/smoothScroll';
 
 const Navbar = () => {
-  const [isPlaying, setIsPlaying] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   useEffect(() => {
-    const unsubscribe = soundPlayer.subscribe(({ isPlaying }) => {
-      setIsPlaying(isPlaying);
-    });
-
     const handleScroll = () => {
       if (window.scrollY > 50) {
         setScrolled(true);
@@ -23,7 +17,6 @@ const Navbar = () => {
 
     window.addEventListener('scroll', handleScroll, { passive: true });
     return () => {
-      unsubscribe();
       window.removeEventListener('scroll', handleScroll);
     };
   }, []);
@@ -84,32 +77,8 @@ const Navbar = () => {
             ))}
           </nav>
 
-          {/* Actions: Audio Toggle & RSVP CTA */}
+          {/* Actions: RSVP CTA */}
           <div className="flex items-center gap-3">
-            {/* Music Button */}
-            <button
-              onClick={() => soundPlayer.togglePlay()}
-              aria-label="Toggle ambient music"
-              className="px-3.5 py-1.5 rounded-full border border-amber-400/40 bg-amber-950/20 hover:bg-amber-900/40 text-amber-200 text-xs flex items-center gap-2 transition-all cursor-pointer shadow-[0_0_12px_rgba(245,158,11,0.15)] group"
-            >
-              {isPlaying ? (
-                <>
-                  <Volume2 className="w-3.5 h-3.5 text-amber-400 animate-pulse" />
-                  <span className="hidden sm:inline font-mono text-[11px] tracking-wider">Music On</span>
-                  <div className="flex items-center gap-[2px] h-3">
-                    <span className="w-0.5 h-full bg-amber-400 animate-[bounce_1s_infinite_100ms]" />
-                    <span className="w-0.5 h-2 bg-amber-300 animate-[bounce_1s_infinite_300ms]" />
-                    <span className="w-0.5 h-full bg-amber-400 animate-[bounce_1s_infinite_200ms]" />
-                  </div>
-                </>
-              ) : (
-                <>
-                  <VolumeX className="w-3.5 h-3.5 text-stone-400 group-hover:text-amber-300" />
-                  <span className="hidden sm:inline font-mono text-[11px] tracking-wider text-stone-400 group-hover:text-amber-200">Play Song</span>
-                </>
-              )}
-            </button>
-
             {/* RSVP Button */}
             <button
               onClick={() => handleNavClick('#rsvp')}

@@ -1,18 +1,8 @@
-import React, { useEffect, useState } from 'react';
+import React from 'react';
 import { motion } from 'framer-motion';
-import { Volume2, VolumeX } from 'lucide-react';
-import { soundPlayer } from '../utils/audio';
 
 // Dynamic Circular Swirling Petals & Golden Embers
 const CircularVortexEffects = () => {
-  const [isPlaying, setIsPlaying] = useState(false);
-
-  useEffect(() => {
-    const unsub = soundPlayer.subscribe(({ isPlaying }) => {
-      setIsPlaying(isPlaying);
-    });
-    return () => unsub();
-  }, []);
 
   // 12 circular orbiting particles with distinct radii, speeds, and angular delays
   const orbitingElements = [
@@ -89,27 +79,6 @@ const CircularVortexEffects = () => {
           {p.symbol}
         </motion.div>
       ))}
-
-      {/* Floating Royal Audio Controller */}
-      <div className="fixed bottom-6 right-6 z-50 pointer-events-auto">
-        <button
-          onClick={() => soundPlayer.togglePlay()}
-          className="flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-[#4a0413] to-[#26020b] border-2 border-[#d4af37] text-[#fef08a] shadow-[0_8px_25px_rgba(0,0,0,0.8)] cursor-pointer hover:scale-105 transition-transform"
-          aria-label="Toggle party music"
-        >
-          {isPlaying ? (
-            <>
-              <Volume2 className="w-4 h-4 text-[#d4af37] animate-pulse" />
-              <span className="font-serif text-xs tracking-wider">Celebration Music</span>
-            </>
-          ) : (
-            <>
-              <VolumeX className="w-4 h-4 text-[#d4af37]" />
-              <span className="font-serif text-xs tracking-wider">Play Song 🎵</span>
-            </>
-          )}
-        </button>
-      </div>
     </div>
   );
 };

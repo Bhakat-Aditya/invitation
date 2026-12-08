@@ -1,11 +1,9 @@
 import React, { useEffect } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { initSmoothScroll } from './utils/smoothScroll';
-import FloatingFestivalEffects from './components/FloatingFestivalEffects';
 import Hero from './components/Hero';
 import HorizontalTimeline from './components/HorizontalTimeline';
 import CountdownTimer from './components/CountdownTimer';
-import AnniversarySpecialStage from './components/AnniversarySpecialStage';
 import CircularMovieReel from './components/CircularMovieReel';
 import MovieEndingAnimation from './components/MovieEndingAnimation';
 import Footer from './components/Footer';
@@ -38,17 +36,13 @@ function App() {
         <meta property="og:type" content="website" />
       </Helmet>
 
-      {/* Understated Ambient Audio Controller */}
-      <FloatingFestivalEffects />
-
       {/* Clean Natural Flow:
           1. Home Page Title Section
           2. Horizontal Scroll Lock (Just the Images)
           3. The Deadline Countdown Timer
-          4. 27th December Stage: Cake Cutting & Garland Exchange
-          5. Circular Animation Reel (Just the Images)
-          6. Movie Ending Animation (Just the Images Film Strip)
-          7. Grand Natural Footer
+          4. Circular Animation Reel (Just the Images)
+          5. Movie Ending Animation (Just the Images Film Strip)
+          6. Grand Natural Footer
       */}
       <main className="w-full">
         {/* Step 1: Home page that says the title */}
@@ -60,17 +54,14 @@ function App() {
         {/* Step 3: The deadline countdown timer */}
         <CountdownTimer />
 
-        {/* Step 4: 27th December Stage (Cake Cutting & Garland Exchange) */}
-        <AnniversarySpecialStage />
-
-        {/* Step 5: The circular animation reel (Just the images) */}
+        {/* Step 4: The circular animation reel (Just the images) */}
         <CircularMovieReel />
 
-        {/* Step 6: Movie ending animation (Just the images) */}
+        {/* Step 5: Movie ending animation (Just the images) */}
         <MovieEndingAnimation />
       </main>
 
-      {/* Step 7: Grand Footer */}
+      {/* Step 6: Grand Footer */}
       <Footer />
     </div>
   );

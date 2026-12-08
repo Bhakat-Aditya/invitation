@@ -47,7 +47,7 @@ const Footer = () => {
 
         {/* Bottom Signature */}
         <div className="pt-8 text-xs text-stone-500 font-sans flex flex-col sm:flex-row items-center justify-between gap-4 font-medium">
-          <p>© 2001–2026 The Silver Jubilee Celebration • Sanjana &amp; Susmit Bhakat</p>
+          <p>The Silver Jubilee Celebration • Sanjana &amp; Susmit Bhakat</p>
           <p className="flex items-center gap-1.5 text-amber-950 font-semibold">
             Made with pure love for Mom &amp; Dad <Heart className="w-4 h-4 fill-rose-600 text-rose-600" />
           </p>

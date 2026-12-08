@@ -60,7 +60,7 @@ const CircularMilestoneOrbit = () => {
       <div className="absolute top-6 left-1/2 -translate-x-1/2 z-20 text-center w-full px-4">
         <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#3d0615] border border-[#d4af37] text-[#fef08a] text-xs font-mono uppercase tracking-[0.25em] mb-2 shadow-lg">
           <Sparkles className="w-3.5 h-3.5 text-[#d4af37]" />
-          <span>Scroll-Locked Circular Journey • 2001–2026</span>
+          <span>Scroll-Locked Circular Journey</span>
         </div>
         <h2 className="font-serif text-2xl sm:text-4xl text-white font-normal">
           The 25-Year <span className="gold-foil-text italic font-serif">Celestial Orbit</span>
