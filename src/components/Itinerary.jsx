@@ -5,7 +5,7 @@ import { Clock, Sparkles, Utensils, Music, HeartHandshake, Wine, Gift } from 'lu
 const Itinerary = () => {
   const events = [
     {
-      time: '05:00 PM',
+      time: '07:00 PM',
       title: 'Grand Welcome & Shehnai Melodies',
       subtitle: 'Warm Bengali Reception & Welcome Drinks',
       description:
@@ -15,7 +15,7 @@ const Itinerary = () => {
       accent: 'border-amber-400/50 text-amber-300',
     },
     {
-      time: '06:00 PM',
+      time: '07:45 PM',
       title: 'Vow Renewal & Silver Ring Exchange',
       subtitle: 'Reaffirming 25 Years of Eternal Devotion',
       description:
@@ -25,7 +25,7 @@ const Itinerary = () => {
       accent: 'border-slate-300/60 text-slate-200',
     },
     {
-      time: '07:00 PM',
+      time: '08:30 PM',
       title: 'Grand Cake Cutting & Memory Toast',
       subtitle: 'Audio-Visual Tribute & Family Speeches',
       description:
@@ -35,7 +35,7 @@ const Itinerary = () => {
       accent: 'border-amber-400/50 text-amber-300',
     },
     {
-      time: '08:00 PM',
+      time: '09:15 PM',
       title: 'The Royal Banquet Feast',
       subtitle: 'Lavish Bengali & Mughlai Gala Dinner',
       description:

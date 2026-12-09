@@ -63,7 +63,7 @@ const TravelAndVenue = () => {
                 </a>
 
                 <span className="text-xs font-mono text-[#fef08a] font-bold bg-[#3d0615] px-3 py-2 rounded-lg border border-[#d4af37]">
-                  Party starts: 27 Dec, 5:00 PM
+                  Party starts: 27 Dec, 7:00 PM
                 </span>
               </div>
             </div>

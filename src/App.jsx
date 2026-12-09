@@ -26,12 +26,12 @@ function App() {
         <title>Sanjana &amp; Susmit Bhakat 25th Silver Jubilee Anniversary Party • 27 Dec</title>
         <meta
           name="description"
-          content="Cordially inviting all our beloved family, relatives and friends to Sanjana &amp; Susmit Bhakat's 25th Silver Jubilee Anniversary Party on 27th December from 5:00 PM onwards."
+          content="Cordially inviting all our beloved family, relatives and friends to Sanjana &amp; Susmit Bhakat's 25th Silver Jubilee Anniversary Party on 27th December from 7:00 PM onwards."
         />
         <meta property="og:title" content="Sanjana &amp; Susmit Bhakat's 25th Silver Jubilee Anniversary Party" />
         <meta
           property="og:description"
-          content="Celebration party for Sanjana &amp; Susmit Bhakat on 27th December from 5:00 PM. All relatives and friends cordially welcome!"
+          content="Celebration party for Sanjana &amp; Susmit Bhakat on 27th December from 7:00 PM. All relatives and friends cordially welcome!"
         />
         <meta property="og:type" content="website" />
       </Helmet>

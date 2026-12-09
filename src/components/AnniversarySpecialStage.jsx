@@ -53,7 +53,7 @@ const AnniversarySpecialStage = () => {
         </p>
 
         <p className="text-stone-700 text-sm sm:text-base font-serif max-w-xl mx-auto mb-14 font-normal">
-          Join us from 5:00 PM onwards to share in their most sacred, joyous ceremonies and blessing celebrations on stage.
+          Join us from 7:00 PM onwards to share in their most sacred, joyous ceremonies and blessing celebrations on stage.
         </p>
 
         {/* 3 Ceremonial Celebration Cards */}

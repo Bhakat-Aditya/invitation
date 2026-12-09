@@ -77,7 +77,7 @@ const Hero = () => {
                   Timings
                 </p>
                 <p className="font-serif text-xl text-[#291a10] font-semibold tracking-wide whitespace-nowrap">
-                  5:00 PM Onwards
+                  7:00 PM Onwards
                 </p>
               </div>
 

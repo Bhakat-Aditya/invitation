@@ -171,7 +171,7 @@ const MovieEndingAnimation = () => {
 
             {/* Bottom Film Sprocket Holes & Metadata */}
             <div className="flex items-center justify-between px-4 mt-2.5 text-[9px] font-mono text-amber-400/60 uppercase tracking-widest">
-              <span>● 5:00 PM ONWARDS</span>
+              <span>● 7:00 PM ONWARDS</span>
               <div className="flex gap-4">
                 {[...Array(24)].map((_, i) => (
                   <span key={i} className="w-3.5 h-2 rounded-[2px] bg-amber-400/20 border border-amber-400/30 inline-block" />
@@ -197,7 +197,7 @@ const MovieEndingAnimation = () => {
 
           <p className="text-stone-700 font-serif text-base sm:text-lg leading-relaxed mb-8 max-w-lg mx-auto">
             Come join us as we roll out the celebration for Sanjana &amp; Susmit on{' '}
-            <strong className="text-amber-950 font-bold">27th December from 5:00 PM</strong> at{' '}
+            <strong className="text-amber-950 font-bold">27th December from 7:00 PM</strong> at{' '}
             <strong className="text-amber-950 font-bold">Bhakat Lodge, Khaprail Bazar, Midnapore</strong>.
           </p>
 

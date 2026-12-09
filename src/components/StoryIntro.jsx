@@ -71,7 +71,7 @@ const StoryIntro = () => {
 
             <div className="pt-6 mt-6 border-t border-[#d4af37]/30 flex items-center gap-3 text-[#fef08a] text-xs font-mono tracking-wider uppercase font-bold">
               <Sparkles className="w-4 h-4 text-[#d4af37]" />
-              <span>Bhakat Lodge • 27 December • From 5:00 PM</span>
+              <span>Bhakat Lodge • 27 December • From 7:00 PM</span>
             </div>
           </div>
         </div>

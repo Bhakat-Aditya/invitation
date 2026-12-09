@@ -14,11 +14,11 @@ const CountdownTimer = () => {
     const calculateTargetDate = () => {
       const now = new Date();
       let targetYear = 2026;
-      // 5:00 PM IST is 17:00:00+05:30
-      let target = new Date(`${targetYear}-12-27T17:00:00+05:30`);
+      // 7:00 PM IST is 19:00:00+05:30
+      let target = new Date(`${targetYear}-12-27T19:00:00+05:30`);
 
       if (now.getTime() > target.getTime()) {
-        target = new Date(`${targetYear + 1}-12-27T17:00:00+05:30`);
+        target = new Date(`${targetYear + 1}-12-27T19:00:00+05:30`);
       }
       return target;
     };
@@ -61,7 +61,7 @@ const CountdownTimer = () => {
         {/* Festive Badge (Soft, borderless) */}
         <div className="inline-flex items-center gap-2 px-6 py-2 rounded-full bg-white/90 shadow-sm text-amber-950 text-xs font-mono uppercase tracking-[0.2em] mb-4">
           <Sparkles className="w-4 h-4 text-amber-600 animate-spin" style={{ animationDuration: '6s' }} />
-          <span className="font-bold">Counting Down to 27th December, 5:00 PM IST</span>
+          <span className="font-bold">Counting Down to 27th December, 7:00 PM IST</span>
         </div>
 
         <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl text-[#291a10] font-normal mb-3">

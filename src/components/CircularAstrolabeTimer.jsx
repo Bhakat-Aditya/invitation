@@ -22,10 +22,10 @@ const CircularAstrolabeTimer = () => {
     const calculateTargetDate = () => {
       const now = new Date();
       let targetYear = now.getFullYear();
-      let target = new Date(targetYear, 11, 27, 17, 0, 0); // 27 Dec 5:00 PM
+      let target = new Date(targetYear, 11, 27, 19, 0, 0); // 27 Dec 7:00 PM
 
       if (now.getTime() > target.getTime()) {
-        target = new Date(targetYear + 1, 11, 27, 17, 0, 0);
+        target = new Date(targetYear + 1, 11, 27, 19, 0, 0);
       }
       return target;
     };
@@ -116,7 +116,7 @@ const CircularAstrolabeTimer = () => {
         </div>
 
         <h2 className="font-serif text-3xl sm:text-5xl text-white font-normal mb-3">
-          Ticking Down to <span className="gold-foil-text italic font-serif">27th December, 5:00 PM</span>
+          Ticking Down to <span className="gold-foil-text italic font-serif">27th December, 7:00 PM</span>
         </h2>
         <p className="text-amber-100/80 font-serif text-sm sm:text-base max-w-xl mx-auto mb-10 font-light">
           An authentic mechanical astronomical countdown to the moment we welcome all guests at Bhakat Lodge, Midnapore.

@@ -197,7 +197,7 @@ const CircularHeroUniverse = () => {
 
             <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#3d0615]/80 border border-[#d4af37]/40 shadow-sm text-xs font-mono text-[#fef08a]">
               <Clock className="w-4 h-4 text-[#d4af37]" />
-              <span>From 5:00 PM Onwards</span>
+              <span>From 7:00 PM Onwards</span>
             </div>
 
             <a

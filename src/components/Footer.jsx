@@ -22,7 +22,7 @@ const Footer = () => {
         </h3>
 
         <p className="text-stone-700 max-w-md mx-auto text-base sm:text-lg font-serif mb-8">
-          27th December • From 5:00 PM Onwards at{' '}
+          27th December • From 7:00 PM Onwards at{' '}
           <strong className="text-amber-950 font-bold">Bhakat Lodge</strong>
         </p>
 
@@ -30,7 +30,7 @@ const Footer = () => {
         <div className="inline-flex flex-wrap items-center justify-center gap-4 px-7 py-3 rounded-full bg-white text-xs sm:text-sm font-mono mb-10 shadow-md shadow-stone-900/5">
           <span className="flex items-center gap-2 text-amber-900 font-bold">
             <Calendar className="w-4 h-4 text-amber-600" />
-            27th December • 5:00 PM
+            27th December • 7:00 PM
           </span>
           <span className="text-stone-300">•</span>
           <a

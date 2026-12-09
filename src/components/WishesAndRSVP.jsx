@@ -42,7 +42,7 @@ const WishesAndRSVP = () => {
               Twenty-five years ago, Mom and Dad began a sacred union built on mutual respect, perseverance, and boundless love. Through every joy and challenge, our family has been deeply blessed by your continuous affection, warmth, and guidance.
             </p>
             <p>
-              As they complete a quarter century of their golden companionship, we cordially solicit your gracious presence along with your entire family at <strong className="text-[#fef08a] font-semibold">Bhakat Lodge, Habibpur Phadi, Midnapore</strong> on <strong className="text-[#fef08a] font-semibold">27th December from 5:00 PM onwards</strong>.
+              As they complete a quarter century of their golden companionship, we cordially solicit your gracious presence along with your entire family at <strong className="text-[#fef08a] font-semibold">Bhakat Lodge, Habibpur Phadi, Midnapore</strong> on <strong className="text-[#fef08a] font-semibold">27th December from 7:00 PM onwards</strong>.
             </p>
             <p className="pt-2 text-sm text-[#fde68a] font-serif italic">
               — With deepest love, reverence &amp; folded hands, the Family.

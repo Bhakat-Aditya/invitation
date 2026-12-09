@@ -48,7 +48,7 @@ const PartyHighlights = () => {
             An Evening of Pure <span className="gold-foil-text italic font-serif">Joy &amp; Celebration</span>
           </h2>
           <p className="text-amber-100/90 text-base sm:text-lg font-serif font-light">
-            No complex schedules — just a heartwarming party starting at <strong>5:00 PM on 27th December</strong> at <strong>Bhakat Lodge, Midnapore</strong>!
+            No complex schedules — just a heartwarming party starting at <strong>7:00 PM on 27th December</strong> at <strong>Bhakat Lodge, Midnapore</strong>!
           </p>
         </div>
 
@@ -84,7 +84,7 @@ const PartyHighlights = () => {
 
                 <div className="pt-6 mt-6 border-t border-[#d4af37]/20 flex items-center gap-2 text-[#fef08a] font-mono text-xs uppercase tracking-wider font-bold">
                   <Sparkles className="w-3.5 h-3.5 text-[#d4af37]" />
-                  <span>Bhakat Lodge Midnapore • From 5:00 PM</span>
+                  <span>Bhakat Lodge Midnapore • From 7:00 PM</span>
                 </div>
               </div>
             );
