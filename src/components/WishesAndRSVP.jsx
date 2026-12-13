@@ -39,7 +39,7 @@ const WishesAndRSVP = () => {
               Respected Elders, Dear Relatives &amp; Friends,
             </p>
             <p>
-              Twenty-five years ago, Mom and Dad began a sacred union built on mutual respect, perseverance, and boundless love. Through every joy and challenge, our family has been deeply blessed by your continuous affection, warmth, and guidance.
+              Twenty-five years ago, Sanjana and Susmit began a sacred union built on mutual respect, perseverance, and boundless love. Through every joy and challenge, everyone around them has been deeply blessed by their continuous affection, warmth, and guidance.
             </p>
             <p>
               As they complete a quarter century of their golden companionship, we cordially solicit your gracious presence along with your entire family at <strong className="text-[#fef08a] font-semibold">Bhakat Lodge, Habibpur Phadi, Midnapore</strong> on <strong className="text-[#fef08a] font-semibold">27th December from 7:00 PM onwards</strong>.
@@ -67,7 +67,7 @@ const WishesAndRSVP = () => {
                 <input
                   type="text"
                   required
-                  placeholder="Write a sweet anniversary blessing for Mom & Dad..."
+                  placeholder="Write a sweet anniversary blessing for Sanjana & Susmit..."
                   value={wish}
                   onChange={(e) => setWish(e.target.value)}
                   className="flex-1 px-4 py-3 rounded-xl bg-black/50 border border-[#d4af37]/40 text-white text-sm placeholder:text-stone-400 focus:outline-none focus:border-[#d4af37]"

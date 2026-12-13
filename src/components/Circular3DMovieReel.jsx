@@ -63,7 +63,7 @@ const Circular3DMovieReel = () => {
           <span>Scroll-Locked 360° Circular Movie Reel</span>
         </div>
         <h2 className="font-serif text-2xl sm:text-4xl text-white font-normal">
-          The <span className="gold-foil-text italic font-serif">Silver Screen of Mom &amp; Dad&apos;s Life</span>
+          The <span className="gold-foil-text italic font-serif">Silver Screen of Sanjana &amp; Susmit&apos;s Life</span>
         </h2>
         <p className="text-amber-100/80 text-xs sm:text-sm font-serif font-light mt-1 hidden sm:block">
           Scroll down to lock the screen and spin the circular film reel through 25 years of memories.

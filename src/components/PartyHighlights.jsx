@@ -13,7 +13,7 @@ const PartyHighlights = () => {
     {
       title: 'Non-Stop Music, Dance & High Spirits',
       subtitle: '90s romantic hits to lively dance beats',
-      desc: 'Mom & Dad’s favorite romantic classics, family group dances, and festive celebrations under the Midnapore starlit sky.',
+      desc: 'Sanjana & Susmit’s favorite romantic classics, family group dances, and festive celebrations under the Midnapore starlit sky.',
       emoji: '🎵',
       icon: Music,
     },
@@ -27,7 +27,7 @@ const PartyHighlights = () => {
     {
       title: 'Heartfelt Adda & Reconnecting',
       subtitle: 'Stories, laughter, and endless tea',
-      desc: 'No rigid formality or functions — just pure joyful adda with childhood relatives, cousins, and lifelong family friends celebrating Mom & Dad.',
+      desc: 'No rigid formality or functions — just pure joyful adda with childhood relatives, cousins, and lifelong family friends celebrating Sanjana & Susmit.',
       emoji: '☕',
       icon: MessageSquare,
     },

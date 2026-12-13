@@ -16,14 +16,14 @@ const StoryIntro = () => {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#3d0615] border border-[#d4af37]/40 text-[#fef08a] text-xs font-mono uppercase tracking-[0.25em] mb-4">
             <Sparkles className="w-3.5 h-3.5 text-[#d4af37]" />
-            <span>Honoring Our Beloved Parents</span>
+            <span>Honoring Sanjana &amp; Susmit</span>
           </div>
           <h2 className="font-serif text-3xl sm:text-5xl md:text-6xl text-white font-normal leading-tight mb-5">
             A Quarter Century of{' '}
             <span className="font-serif italic gold-foil-text">Sacred Devotion</span>
           </h2>
           <p className="font-serif text-amber-100/90 text-base sm:text-lg font-light leading-relaxed">
-            Twenty-five years ago in <strong className="text-[#fef08a] font-semibold">Midnapore</strong>, Mom and Dad began a life filled with quiet sacrifices, unconditional devotion, and an open home that always welcomes family arriving from <strong className="text-[#fef08a] font-semibold">Kolkata</strong> with warm smiles and sweet treats.
+            Twenty-five years ago in <strong className="text-[#fef08a] font-semibold">Midnapore</strong>, Sanjana and Susmit began a life filled with quiet sacrifices, unconditional devotion, and an open home that always welcomes family arriving from <strong className="text-[#fef08a] font-semibold">Kolkata</strong> with warm smiles and sweet treats.
           </p>
         </div>
 
@@ -39,7 +39,7 @@ const StoryIntro = () => {
                 The Pillars of Our Family
               </h3>
               <p className="text-amber-100/80 font-serif font-light leading-relaxed text-sm sm:text-base">
-                From their earliest days to raising their family in Midnapore, they have stood shoulder-to-shoulder through every turn of life. Mom&apos;s gentle warmth and Dad&apos;s steadfast patience have made our family house a true home.
+                From their earliest days to raising their family in Midnapore, they have stood shoulder-to-shoulder through every turn of life. Sanjana&apos;s gentle warmth and Susmit&apos;s steadfast patience have made their house a true home.
               </p>
               <p className="text-amber-100/80 font-serif font-light leading-relaxed text-sm sm:text-base">
                 Whenever relatives visit from Kolkata, the house instantly fills with the aroma of freshly cooked feast, sweet sandesh, and cheerful adda.
@@ -62,7 +62,7 @@ const StoryIntro = () => {
                 The Joy in Every Small Moment
               </h3>
               <p className="text-amber-100/80 font-serif font-light leading-relaxed text-sm sm:text-base">
-                True romance isn&apos;t just about big occasions — it&apos;s Dad making sure Mom gets her evening tea just the way she likes it, Mom keeping Dad&apos;s favorite sweets aside during Puja, and the warmth they share each morning on the verandah.
+                True romance isn&apos;t just about big occasions — it&apos;s Susmit making sure Sanjana gets her evening tea just the way she likes it, Sanjana keeping Susmit&apos;s favorite sweets aside during Puja, and the warmth they share each morning on the verandah.
               </p>
               <p className="text-amber-100/80 font-serif font-light leading-relaxed text-sm sm:text-base">
                 Twenty-five years have only deepened their bond. On 27th December, we gather at Bhakat Lodge to celebrate this inspirational couple!

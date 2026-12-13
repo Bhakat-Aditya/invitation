@@ -55,7 +55,7 @@ const Navbar = () => {
             </div>
             <div>
               <p className="font-serif text-sm tracking-[0.25em] uppercase text-stone-200 group-hover:text-amber-300 transition-colors">
-                Mom & Dad
+                Sanjana &amp; Susmit
               </p>
               <p className="text-[10px] tracking-[0.3em] uppercase text-amber-400/90 font-mono">
                 Silver Jubilee • Midnapore

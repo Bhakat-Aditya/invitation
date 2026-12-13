@@ -19,7 +19,7 @@ const Itinerary = () => {
       title: 'Vow Renewal & Silver Ring Exchange',
       subtitle: 'Reaffirming 25 Years of Eternal Devotion',
       description:
-        'Mom and Dad reaffirm their sacred vows surrounded by the warmth and blessings of all loved ones, exchanging commemorative silver rings.',
+        'Sanjana and Susmit reaffirm their sacred vows surrounded by the warmth and blessings of all loved ones, exchanging commemorative silver rings.',
       icon: Sparkles,
       badge: 'Milestone Ritual',
       accent: 'border-slate-300/60 text-slate-200',
@@ -29,7 +29,7 @@ const Itinerary = () => {
       title: 'Grand Cake Cutting & Memory Toast',
       subtitle: 'Audio-Visual Tribute & Family Speeches',
       description:
-        'Gather around as Mom & Dad cut the tiered Silver Jubilee cake. We premiere a heartwarming video tribute looking back at 25 golden years, followed by heartfelt toasts.',
+        'Gather around as Sanjana & Susmit cut the tiered Silver Jubilee cake. We premiere a heartwarming video tribute looking back at 25 golden years, followed by heartfelt toasts.',
       icon: Wine,
       badge: 'Celebration Toast',
       accent: 'border-amber-400/50 text-amber-300',

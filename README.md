@@ -1,4 +1,4 @@
-# 💍 Mom & Dad's 25th Silver Jubilee Anniversary Party Website
+# 💍 Sanjana & Susmit Bhakat's 25th Silver Jubilee Anniversary Party Website
 ### *The Complete Cinematic Invitation Flow with Special 27th December Stage*
 
 > **Venue:** Bhakat Lodge, Habibpur Phadi, Mamev Rd, Khaprail Bazar, Midnapore, West Bengal 721101  
@@ -12,8 +12,8 @@
 
 1. **Home Page with the Grand Title:**
    - Auspicious invocation (`|| শ্রী গণেশায় নমঃ || • || শুভ বিবাহ বার্ষিকী ||`).
-   - Title: **Mom & Dad's 25th Anniversary Party**.
-   - Photo portrait of Mom & Dad with silver and gold filigree.
+   - Title: **Sanjana & Susmit Bhakat's 25th Anniversary Party**.
+   - Photo portrait of Sanjana & Susmit with silver and gold filigree.
    - Key event details: 27th December, from 7:00 PM, at Bhakat Lodge, Midnapore.
    - Direct Google Maps link: [https://maps.app.goo.gl/hXdk5tMuxCzrPkFQ8](https://maps.app.goo.gl/hXdk5tMuxCzrPkFQ8).
 
