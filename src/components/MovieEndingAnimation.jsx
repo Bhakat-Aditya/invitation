@@ -1,7 +1,7 @@
 import React, { useRef, useEffect } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { MapPin, Heart, Film, Clapperboard, Sparkles } from 'lucide-react';
+import { MapPin, Heart, Clapperboard } from 'lucide-react';
 import { GALLERY_PHOTOS, CIRCULAR_REEL_MEMORIES, TIMELINE_STORIES } from '../data/photos';
 
 gsap.registerPlugin(ScrollTrigger);
